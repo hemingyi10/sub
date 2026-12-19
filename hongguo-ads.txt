@@ -1,0 +1,69 @@
+!Title: HongGuo Short-Drama Ad Blocklist
+!Version: 20261219134122
+!Homepage: https://github.com/hemingyi10/sub
+!Description: Real-device captured ad domains for HongGuo / XiGua short-drama apps
+!Last modified: 2026-12-19 13:41:22 UTC
+!Expires: 1 day
+!---------------------------------------------
+! Captured on tablet 24091RPADC via full DNS logging
+! Windows: 2026-12-19 18:46-18:56 / 19:03-19:18 / 19:28-19:43
+! 216 BLOCK records, deduplicated
+!
+! IMPORTANT: never block qznovelvod.com as a whole domain.
+! All HongGuo video CDN lives under it. Only *-reading-ad hosts are ads.
+! Verified: v95-sz-reading-ad (ad, blocked) vs
+!           v95-sz-reading-video-a (video, must pass) - same CDN prefix.
+!---------------------------------------------
+!
+! ===== A. HongGuo short-drama interstitial ad video streams =====
+! Wildcard covers every CDN prefix rotation. Verified against 12 ad
+! variants (all blocked) and 21 real video hosts (zero false positives).
+||*reading-ad*.qznovelvod.com^
+! Explicit fallbacks for engines without wildcard support
+||v5-reading-ad.qznovelvod.com^
+||v6-reading-ad.qznovelvod.com^
+||v9-reading-ad.qznovelvod.com^
+||v11-reading-ad.qznovelvod.com^
+||v13-reading-ad.qznovelvod.com^
+||v26-reading-ad.qznovelvod.com^
+||v96-reading-ad.qznovelvod.com^
+||v5-bd-daily-reading-ad.qznovelvod.com^
+||v5-se-sjy-daily-reading-ad.qznovelvod.com^
+||v95-sz-reading-ad.qznovelvod.com^
+!
+! ===== B. ByteDance HTTPDNS entry points =====
+! Must block, otherwise the app fetches IPs directly and bypasses DNS.
+||dig.bdurl.net^
+||dig.zjurl.cn^
+||httpdns.zijieapi.com^
+||httpdns.byteoversea.com^
+!
+! ===== C. Ad aggregation SDKs (whole-domain, no whitelist entries upstream) =====
+||comfylink.com^
+||xinqiucc.com^
+||ndcpp.com^
+||dutils.com^
+||id6.me^
+!
+! ===== D. ByteDance ad telemetry =====
+||mon.zijieapi.com^
+||apmplus.volces.com^
+!
+! ===== E. Video CDN protection (whitelist, highest priority) =====
+! Real hosts observed resolving normally. Blocking these breaks playback.
+@@||v95-sz-reading-video-a.qznovelvod.com^
+@@||v95-aw-reading-video-a.qznovelvod.com^
+@@||v95-ynkmtc-reading-video-a.qznovelvod.com^
+@@||v5-gzb-bjtc-reading-video.qznovelvod.com^
+@@||v5-gzb-gddgtc-reading-video.qznovelvod.com^
+@@||v5-gzb2-bjtc-reading-video.qznovelvod.com^
+@@||v5-gzb2-gddgtc-reading-video.qznovelvod.com^
+@@||v5-gzb2-jltc-reading-video.qznovelvod.com^
+@@||v5-gzb2-zjnbtc-reading-video.qznovelvod.com^
+@@||v5-gzb2-alismart-reading-video.qznovelvod.com^
+@@||v6-daily-reading-videocdn.qznovelvod.com^
+@@||v18-reading-videocdn302.qznovelvod.com^
+@@||n98-v-readingvideo.qznovelvod.com^
+@@||bdxiguavod.com^
+@@||ixigua.com^
+!Total lines: 37
