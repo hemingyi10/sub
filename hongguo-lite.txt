@@ -1,0 +1,40 @@
+!Title: HongGuo Ad Blocklist
+!Version: 20261219135407
+!Expires: 1 day
+||*reading-ad*.qznovelvod.com^
+||v5-reading-ad.qznovelvod.com^
+||v6-reading-ad.qznovelvod.com^
+||v9-reading-ad.qznovelvod.com^
+||v11-reading-ad.qznovelvod.com^
+||v13-reading-ad.qznovelvod.com^
+||v26-reading-ad.qznovelvod.com^
+||v96-reading-ad.qznovelvod.com^
+||v5-bd-daily-reading-ad.qznovelvod.com^
+||v5-se-sjy-daily-reading-ad.qznovelvod.com^
+||v95-sz-reading-ad.qznovelvod.com^
+||dig.bdurl.net^
+||dig.zjurl.cn^
+||httpdns.zijieapi.com^
+||httpdns.byteoversea.com^
+||comfylink.com^
+||xinqiucc.com^
+||ndcpp.com^
+||dutils.com^
+||id6.me^
+||mon.zijieapi.com^
+||apmplus.volces.com^
+@@||v95-sz-reading-video-a.qznovelvod.com^
+@@||v95-aw-reading-video-a.qznovelvod.com^
+@@||v95-ynkmtc-reading-video-a.qznovelvod.com^
+@@||v5-gzb-bjtc-reading-video.qznovelvod.com^
+@@||v5-gzb-gddgtc-reading-video.qznovelvod.com^
+@@||v5-gzb2-bjtc-reading-video.qznovelvod.com^
+@@||v5-gzb2-gddgtc-reading-video.qznovelvod.com^
+@@||v5-gzb2-jltc-reading-video.qznovelvod.com^
+@@||v5-gzb2-zjnbtc-reading-video.qznovelvod.com^
+@@||v5-gzb2-alismart-reading-video.qznovelvod.com^
+@@||v6-daily-reading-videocdn.qznovelvod.com^
+@@||v18-reading-videocdn302.qznovelvod.com^
+@@||n98-v-readingvideo.qznovelvod.com^
+@@||bdxiguavod.com^
+@@||ixigua.com^

@@ -1,0 +1,23 @@
+!Title: HongGuo Ads Basic
+!Version: 20261219135417
+||v5-reading-ad.qznovelvod.com^
+||v6-reading-ad.qznovelvod.com^
+||v9-reading-ad.qznovelvod.com^
+||v11-reading-ad.qznovelvod.com^
+||v13-reading-ad.qznovelvod.com^
+||v26-reading-ad.qznovelvod.com^
+||v96-reading-ad.qznovelvod.com^
+||v5-bd-daily-reading-ad.qznovelvod.com^
+||v5-se-sjy-daily-reading-ad.qznovelvod.com^
+||v95-sz-reading-ad.qznovelvod.com^
+||dig.bdurl.net^
+||dig.zjurl.cn^
+||httpdns.zijieapi.com^
+||httpdns.byteoversea.com^
+||comfylink.com^
+||xinqiucc.com^
+||ndcpp.com^
+||dutils.com^
+||id6.me^
+||mon.zijieapi.com^
+||apmplus.volces.com^
